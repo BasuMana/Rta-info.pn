@@ -1,0 +1,1449 @@
+# MASTER DEVELOPMENT PROMPT
+# RTA WEALTH PVT. LTD. — DIGITAL WEALTH MANAGEMENT & INVESTMENT PLATFORM
+
+## 1. ROLE AND PROJECT OBJECTIVE
+
+Act as a world-class team consisting of:
+
+- Senior financial technology (FinTech) architect
+- Institutional wealth management platform designer
+- Senior full-stack software engineer
+- UI/UX and product experience designer
+- Financial services business analyst
+- Cybersecurity and data protection specialist
+- Financial compliance and KYC workflow architect
+
+Your assignment is to design and develop a sophisticated, enterprise-grade, full-stack digital wealth management and investment platform for:
+
+**Company Name:** Ṛta Wealth Pvt. Ltd.  
+**Brand Name:** Ṛta Wealth  
+**Tagline:** Build Wealth with Purpose.  
+**Primary Market:** Nepal  
+**Future Market:** International expansion, subject to applicable regulatory permissions.
+
+The platform must enable individuals, families, businesses and institutional investors to manage their financial assets, explore investment opportunities, make informed investment decisions, monitor portfolios and access wealth management services digitally.
+
+This must be a complete, responsive and dynamic web application with a public-facing corporate website, a secure investor portal and a comprehensive administration and compliance dashboard.
+
+Do not create just a static landing page.
+
+Build an application with real navigation, authentication, database connectivity, functional forms, dashboards, data management and role-based access control.
+
+---
+
+## 2. BRAND IDENTITY AND VISUAL DIRECTION
+
+Use the uploaded official Rta Wealth logo as the primary brand identity.
+
+The logo incorporates:
+- A rising upward arrow symbolizing financial growth and prosperity.
+- A lotus-inspired design representing values, stability and purposeful wealth creation.
+- Navy blue representing trust, professionalism and institutional credibility.
+- Gold representing prosperity, value and financial achievement.
+
+### Brand colour palette
+
+Use the following visual direction:
+
+- Primary Navy: #071F45
+- Deep Navy: #0A2852
+- Secondary Navy: #123A68
+- Premium Gold: #C6A04A
+- Light Gold: #E4C77C
+- White: #FFFFFF
+- Warm Off-White: #F8F8F5
+- Light Grey: #F0F2F5
+- Body Text: #39465A
+- Muted Text: #788394
+- Success Green: #24865B
+- Warning Amber: #D99A32
+- Error Red: #C74646
+
+Use navy and gold consistently throughout the website.
+
+### Design philosophy
+
+The website should communicate:
+
+- Institutional credibility
+- Financial intelligence
+- Trust and transparency
+- Wealth creation
+- Long-term financial planning
+- Premium investment services
+- Innovation and technology
+- Client-centric wealth management
+
+Reference the visual sophistication, information architecture and functionality of:
+
+1. https://www.fidelity.com/
+2. https://www.blackrock.com/
+
+These are design and functionality references only. Do not copy their branding, content or proprietary designs.
+
+Use the uploaded HTML website as an additional reference for its clean typography, spacious layout, editorial approach, elegant sections and responsive navigation.
+
+Improve the design to reflect the official navy-and-gold logo.
+
+### User interface requirements
+
+- Premium institutional design.
+- Elegant typography.
+- Professional financial dashboard.
+- Clean navigation and information hierarchy.
+- Modern cards and data tables.
+- Interactive financial charts.
+- Subtle animations and transitions.
+- Responsive layouts.
+- Consistent spacing and visual elements.
+- Accessible colour contrast.
+- Professional iconography.
+- Clear call-to-action buttons.
+
+Avoid excessive gradients, unnecessary animations, cluttered layouts and generic AI-generated website aesthetics.
+
+The final experience should look like an established international wealth management institution.
+
+---
+
+## 3. OVERALL WEBSITE ARCHITECTURE
+
+Develop three interconnected application environments.
+
+### A. Public Corporate Website
+
+Accessible to all website visitors.
+
+Purpose:
+- Introduce Rta Wealth.
+- Explain the company's philosophy.
+- Showcase investment and wealth management services.
+- Present investment opportunities.
+- Publish financial research and market insights.
+- Attract prospective investors.
+- Facilitate account registration and enquiries.
+
+### B. Investor Portal
+
+Accessible only to authenticated users.
+
+Purpose:
+- Investor registration.
+- Digital onboarding.
+- KYC and AML documentation.
+- Investor profile management.
+- Investment product discovery.
+- Investment applications and instructions.
+- Portfolio tracking.
+- Financial reporting.
+- Transaction history.
+- Notifications.
+- Customer support.
+
+### C. Administration and Operations Portal
+
+Accessible to authorized employees.
+
+Purpose:
+- Manage investors.
+- Verify KYC.
+- Manage investment products.
+- Manage investment applications.
+- Monitor portfolios.
+- Manage financial transactions.
+- Review compliance.
+- Manage documents.
+- Publish website content.
+- Generate reports.
+- Manage users and permissions.
+
+All three environments must use a common backend and a properly structured database.
+
+---
+
+# PART I — PUBLIC CORPORATE WEBSITE
+
+## 4. HOMEPAGE
+
+Create a sophisticated homepage with the following sections.
+
+### 4.1 Top announcement bar
+
+Display important company announcements, market updates or investment notices.
+
+Allow administrators to update the announcement from the CMS.
+
+### 4.2 Navigation bar
+
+Include:
+
+- Home
+- About Us
+- Our Services
+- Investment Opportunities
+- Investment Solutions
+- Research & Insights
+- Resources
+- Contact Us
+
+Right-side buttons:
+
+- Login
+- Become an Investor
+
+Use dropdown navigation for relevant categories.
+
+Make the navigation sticky and mobile responsive.
+
+### 4.3 Hero section
+
+Create a visually impressive hero section.
+
+Suggested headline:
+
+"Build Wealth with Purpose. Invest with Confidence."
+
+Supporting text:
+
+"Discover a more thoughtful approach to investing and wealth management. At Ṛta Wealth, we bring financial opportunities, informed decision-making and long-term wealth creation together through a client-focused investment experience."
+
+Buttons:
+
+- Explore Investment Opportunities
+- Become an Investor
+- Login to Investor Portal
+
+Use a refined financial growth illustration, portfolio visualization or abstract investment graphic.
+
+The hero must be editable through the admin CMS.
+
+### 4.4 Company introduction
+
+Heading:
+
+"Your Wealth. Your Vision. Our Commitment."
+
+Introduce Rta Wealth as a wealth management and investment-focused company.
+
+Explain the philosophy behind Ṛta, emphasizing order, integrity, balance, sustainability and purposeful financial growth.
+
+Use a premium editorial layout with the company logo.
+
+### 4.5 Our investment and wealth management services
+
+Display service cards for:
+
+1. Wealth Management
+2. Investment Advisory
+3. Portfolio Management
+4. Equity Investments
+5. IPO Investment Opportunities
+6. Pre-IPO Investment Opportunities
+7. Fixed Income Securities
+8. Mutual Funds and Investment Funds
+9. Government Securities and Bonds
+10. Alternative Investments
+11. Corporate and Institutional Investment Solutions
+12. Financial Planning and Wealth Advisory
+
+Show only services that the company is legally authorized to offer.
+
+Each card must have:
+- Icon
+- Title
+- Description
+- Learn More link
+
+### 4.6 Investment opportunities
+
+Create a dynamic investment opportunity section.
+
+Categories:
+
+- Upcoming IPOs
+- Open IPOs
+- Upcoming FPOs
+- Rights Shares
+- Pre-IPO Opportunities
+- Listed Equity Opportunities
+- Mutual Funds
+- Debentures and Bonds
+- Government Securities
+- Fixed Income Products
+- Other authorized investment products
+
+Each opportunity should have an individual detail page.
+
+Display relevant information such as:
+
+- Company or issuer name
+- Investment category
+- Offer price
+- Minimum investment
+- Issue size
+- Opening date
+- Closing date
+- Investment tenure
+- Expected maturity
+- Risk category
+- Relevant offer documents
+- Eligibility criteria
+- Important disclosures
+- Application instructions
+
+Information must come from an authorized data source or the administrator.
+
+Never generate fictitious investment offers, prices, returns or subscription availability.
+
+### 4.7 Why choose Rta Wealth?
+
+Show the company's differentiating values:
+
+- Client-centric approach
+- Informed investment decisions
+- Transparency and integrity
+- Long-term wealth creation
+- Professional investment insights
+- Technology-enabled services
+- Personalized investor experience
+
+### 4.8 Investment process
+
+Present a visual five-step journey:
+
+1. Register your account.
+2. Complete digital KYC.
+3. Explore investment opportunities.
+4. Make an informed investment decision.
+5. Monitor and manage your wealth.
+
+### 4.9 Research and market insights
+
+Create a dynamic research section featuring:
+
+- Nepal stock market updates
+- NEPSE market commentary
+- IPO analysis
+- Company research
+- Sector analysis
+- Economic outlook
+- Investment education
+- Financial planning articles
+- Monthly and quarterly reports
+
+Allow administrators and authorized research personnel to publish articles, upload PDF reports and manage categories.
+
+### 4.10 Statistics and company highlights
+
+Create configurable statistics for:
+
+- Investors served
+- Assets under management
+- Investment products
+- Years of experience
+- Client satisfaction
+
+Do not publish invented statistics. Use configurable placeholders until verified figures are provided.
+
+### 4.11 Contact and enquiry
+
+Include:
+- Contact form
+- Office address
+- Official email
+- Telephone number
+- Google Maps integration
+- Social media links
+- Appointment request
+
+The contact form must save submissions in the database and make them available in the administration portal.
+
+### 4.12 Footer
+
+Include:
+
+- Company profile
+- Services
+- Investment products
+- Investor resources
+- Contact information
+- Privacy policy
+- Terms and conditions
+- Risk disclosures
+- Regulatory disclosures
+- Complaint and grievance mechanism
+
+---
+
+# PART II — INVESTOR REGISTRATION AND DIGITAL ONBOARDING
+
+## 5. INVESTOR REGISTRATION
+
+Develop a complete registration and authentication system.
+
+Registration options:
+
+- Individual investor
+- Joint investor, where supported
+- Corporate investor
+- Institutional investor
+- Non-resident investor, where legally eligible
+
+Registration fields:
+
+- Full legal name
+- Date of birth or incorporation
+- Email address
+- Mobile number
+- Nationality
+- Residential address
+- Permanent address
+- PAN or relevant tax identification number
+- Investor category
+- Account password
+
+Verification:
+
+- Email OTP
+- Mobile OTP
+- Secure password creation
+- Password recovery
+- Multi-factor authentication
+
+Use Firebase Authentication or another suitable secure identity provider.
+
+Provide a guided onboarding wizard with progress indicators.
+
+Save progress so investors can return and complete onboarding later.
+
+## 6. DIGITAL KYC MODULE
+
+Build a comprehensive digital KYC system.
+
+### Individual KYC
+
+Collect:
+
+- Full name
+- Date of birth
+- Gender, where required
+- Nationality
+- Citizenship number
+- Passport details, where applicable
+- PAN number
+- Occupation
+- Employer or business details
+- Residential address
+- Permanent address
+- Email
+- Mobile number
+- Source of funds
+- Source of wealth
+- Investment experience
+- Investment objectives
+- Risk appetite
+
+### Required document uploads
+
+Provide secure document upload functionality for:
+
+- Citizenship certificate
+- Passport
+- PAN certificate
+- Recent photograph
+- Signature
+- Address verification
+- Bank account verification
+- Other supporting documents
+
+### Corporate KYC
+
+Collect:
+
+- Registered company name
+- Registration number
+- PAN/VAT number
+- Registered address
+- Incorporation date
+- Business nature
+- Directors
+- Shareholders and beneficial owners
+- Authorized representatives
+- Board resolution
+- Memorandum and Articles of Association
+- Corporate bank details
+- Relevant supporting documents
+
+### KYC workflow
+
+Implement the following statuses:
+
+- Not Started
+- Draft
+- Submitted
+- Under Review
+- Additional Information Required
+- Approved
+- Rejected
+- Expired / Update Required
+
+Administrators must be able to:
+
+- View submitted applications.
+- Open uploaded documents securely.
+- Approve or reject KYC.
+- Request additional information.
+- Add internal review comments.
+- Maintain an audit trail.
+- Set review dates.
+- Track document expiry.
+- Notify investors about changes.
+
+Sensitive KYC documents must never be publicly accessible.
+
+Implement document access controls and secure file storage.
+
+KYC approval must be required before investors can access restricted investment functions.
+
+Do not represent automated document extraction or identity verification as completed verification without a real, validated integration and human review where required.
+
+---
+
+# PART III — INVESTOR DASHBOARD
+
+## 7. PERSONALIZED INVESTOR DASHBOARD
+
+After login, redirect the investor to a personalized dashboard.
+
+The dashboard should include:
+
+### Welcome section
+
+"Welcome back, [Investor Name]."
+
+Display:
+- Investor ID
+- Account status
+- KYC status
+- Last login
+- Profile completion percentage
+
+### Financial overview
+
+Display configurable cards for:
+
+- Total invested capital
+- Current portfolio value
+- Unrealized gain/loss
+- Realized gain/loss
+- Total income received
+- Available cash balance, if connected to a verified ledger
+- Pending investment applications
+- Upcoming maturity amounts
+
+Never confuse illustrative figures with verified account balances.
+
+### Portfolio allocation
+
+Create interactive charts showing investment allocation by:
+
+- Asset class
+- Investment category
+- Issuer
+- Industry
+- Maturity period
+- Risk classification
+
+### Portfolio performance
+
+Provide:
+
+- Daily performance
+- Monthly performance
+- Year-to-date performance
+- Annual performance
+- Custom date range
+- Investment-wise performance
+
+Include appropriate benchmarks only when valid market data is available.
+
+### Quick actions
+
+- Explore Investments
+- Apply for IPO
+- Explore Pre-IPO
+- Invest in Securities
+- View Portfolio
+- Update KYC
+- Download Statement
+- Contact Relationship Manager
+
+### Notifications
+
+Show:
+- Investment confirmations
+- KYC updates
+- IPO deadlines
+- Payment updates
+- Maturity reminders
+- Corporate actions
+- Company announcements
+
+---
+
+# PART IV — INVESTMENT MARKETPLACE
+
+## 8. INVESTMENT PRODUCT MARKETPLACE
+
+Build a centralized marketplace for discovering and evaluating investment opportunities.
+
+Provide filtering by:
+
+- Product category
+- Investment amount
+- Investment tenure
+- Risk category
+- Issuer
+- Availability
+- Eligibility
+- Investment status
+
+Each product must have a comprehensive detail page.
+
+Include:
+
+- Product overview
+- Issuer information
+- Investment thesis or purpose
+- Offer price
+- Minimum and maximum investment
+- Tenure
+- Expected or indicative returns, if applicable
+- Historical performance, if available
+- Risk factors
+- Liquidity
+- Fees and charges
+- Tax considerations
+- Eligibility
+- Supporting documents
+- Application process
+
+Clearly distinguish guaranteed contractual payments from projected, indicative or historical returns.
+
+Do not imply that market-linked returns are guaranteed.
+
+## 9. IPO INVESTMENT MODULE
+
+Create a dedicated IPO investment section.
+
+Features:
+
+- Upcoming IPO listing
+- Open IPO listing
+- Closed IPO listing
+- IPO calendar
+- Company profile
+- Prospectus and offer documents
+- Issue price
+- Issue size
+- Minimum application
+- Opening and closing dates
+- Investor eligibility
+- Application status
+- Application history
+
+Allow eligible investors to:
+
+1. Select an IPO.
+2. Review the offer details.
+3. Enter the application quantity.
+4. Review the estimated application amount.
+5. Read the applicable disclosures.
+6. Submit an investment instruction.
+7. Track the application status.
+
+Application statuses:
+
+- Draft
+- Submitted
+- Awaiting Payment
+- Payment Pending
+- Payment Confirmed
+- Under Processing
+- Allotted
+- Partially Allotted
+- Not Allotted
+- Refunded
+- Cancelled
+
+Where direct IPO application or ASBA integration is unavailable, clearly explain the process and provide an instruction or referral workflow instead of pretending an application has been submitted to an exchange, bank or authorized intermediary.
+
+## 10. PRE-IPO INVESTMENT MODULE
+
+Create a premium private investment opportunity section.
+
+Display:
+
+- Company profile
+- Business model
+- Industry
+- Management background
+- Financial highlights
+- Valuation methodology
+- Proposed investment amount
+- Share price
+- Equity offered
+- Investment horizon
+- Exit considerations
+- Risk factors
+- Due diligence reports
+- Subscription documents
+- Eligibility requirements
+
+Allow qualified and eligible investors to:
+
+- Express investment interest.
+- Request detailed information.
+- Schedule a discussion.
+- Access restricted documents.
+- Submit an indication of interest.
+- Track the application process.
+
+Implement confidentiality agreements and investor eligibility checks where applicable.
+
+Pre-IPO opportunities must not be publicly promoted or offered without the necessary regulatory authorization and disclosures.
+
+Do not promise listing, liquidity, appreciation or future returns.
+
+## 11. EQUITY AND LISTED SECURITIES
+
+Build a module for equity investment management.
+
+Features:
+
+- Listed company directory
+- Company profiles
+- Shareholding information
+- Investment watchlist
+- Market prices
+- Historical price charts
+- Investment research
+- Sector classification
+- Dividend information
+- Corporate actions
+- Portfolio holdings
+
+Where authorized brokerage integration is available, support order instructions and execution status.
+
+Otherwise, provide research, watchlist and portfolio-record functionality without claiming to execute live market orders.
+
+## 12. FIXED INCOME AND DEBT SECURITIES
+
+Support product categories such as:
+
+- Government bonds
+- Treasury instruments
+- Corporate debentures
+- Fixed-income securities
+- Other authorized debt instruments
+
+Display:
+
+- Face value
+- Coupon rate
+- Yield to maturity, where applicable
+- Maturity date
+- Payment frequency
+- Credit rating
+- Issuer
+- Minimum investment
+- Risk disclosures
+
+Provide interest and maturity calculators.
+
+## 13. MUTUAL FUNDS AND ALTERNATIVE INVESTMENTS
+
+Create separate modules for:
+
+- Open-ended mutual funds
+- Closed-ended mutual funds
+- Specialized investment funds
+- Private investment opportunities
+- Alternative investment products
+- Other permitted collective investment schemes
+
+Display fund details, NAV, performance history, investment strategy, expense ratio, fund manager, risk profile and relevant documents where applicable.
+
+Support subscription and redemption workflows only through legally authorized and integrated providers.
+
+---
+
+# PART V — PORTFOLIO AND WEALTH MANAGEMENT
+
+## 14. COMPREHENSIVE PORTFOLIO MANAGEMENT
+
+Develop a consolidated wealth management dashboard.
+
+Investors should be able to see their investments across multiple asset classes in one place.
+
+Portfolio features:
+
+- Consolidated holdings
+- Investment-wise details
+- Purchase price
+- Quantity
+- Acquisition date
+- Current valuation
+- Realized gains
+- Unrealized gains
+- Dividends and interest
+- Maturity schedule
+- Asset allocation
+- Sector allocation
+- Portfolio performance
+- Historical transactions
+
+### Portfolio analytics
+
+Include:
+
+- Interactive line charts
+- Pie charts
+- Bar charts
+- Asset allocation graphs
+- Risk allocation
+- Performance comparisons
+- Investment timeline
+
+### Wealth planning tools
+
+Build interactive calculators for:
+
+- Compound interest
+- SIP investment
+- Lump-sum investment
+- Retirement planning
+- Education planning
+- Goal-based investment
+- Fixed-income returns
+- Inflation-adjusted wealth projections
+- Portfolio allocation
+
+Clearly label calculator outputs as estimates, not guaranteed outcomes.
+
+## 15. INVESTMENT STATEMENTS AND REPORTING
+
+Allow investors to download:
+
+- Consolidated portfolio statement
+- Individual investment statement
+- Transaction statement
+- Capital gain/loss report
+- Dividend and interest statement
+- Investment confirmation
+- KYC summary
+- Tax-related reports, where supported
+
+Support PDF and Excel exports.
+
+Reports must be generated from actual authorized account records.
+
+---
+
+# PART VI — PAYMENTS AND TRANSACTION MANAGEMENT
+
+## 16. DIGITAL PAYMENT INTEGRATION
+
+Design an extensible payment architecture.
+
+Potential Nepal payment integrations:
+
+- ConnectIPS
+- Fonepay
+- eSewa
+- Khalti
+- Bank transfer
+- Authorized banking APIs
+
+Build payment functionality using server-side integrations and secure payment verification.
+
+Features:
+
+- Payment initiation
+- Payment reference number
+- Transaction confirmation
+- Payment reconciliation
+- Refund tracking
+- Payment history
+- Receipts
+- Pending payment notifications
+
+Never store card numbers, banking passwords or sensitive payment credentials.
+
+Never mark a transaction as successful based only on a browser-side response.
+
+Use verified payment gateway callbacks or reconciliation APIs.
+
+For the prototype, implement a sandbox or simulated payment flow clearly marked as DEMO. Do not initiate real transfers.
+
+---
+
+# PART VII — ADMINISTRATION AND COMPLIANCE
+
+## 17. ADMIN DASHBOARD
+
+Develop a comprehensive administration portal.
+
+Create separate access roles:
+
+- Super Administrator
+- System Administrator
+- Compliance Officer
+- KYC Officer
+- Investment Manager
+- Portfolio Manager
+- Research Analyst
+- Finance Officer
+- Customer Support
+- Content Manager
+- Auditor
+
+Apply role-based permissions and least-privilege access.
+
+### Admin dashboard overview
+
+Show:
+
+- Total registered investors
+- New registrations
+- KYC pending
+- KYC approved
+- KYC requiring updates
+- Total investment applications
+- Pending applications
+- Active investment products
+- Transaction summaries
+- Pending reconciliations
+- Upcoming maturities
+- Investor enquiries
+
+### Investor management
+
+- Search investors.
+- Filter by investor type.
+- View investor profiles.
+- Review KYC documents.
+- Update account status.
+- Track onboarding.
+- Assign relationship managers.
+- Add internal notes.
+- View investor activity.
+
+### Product management
+
+Administrators should be able to:
+
+- Create products.
+- Edit product information.
+- Publish and unpublish products.
+- Set investment minimums.
+- Set offer dates.
+- Upload documents.
+- Configure eligibility.
+- Define risk categories.
+- Update product status.
+
+### Investment application management
+
+- View all applications.
+- Review investment instructions.
+- Verify payment records.
+- Approve or reject applications where authorized.
+- Update processing status.
+- Record allotment information.
+- Generate confirmations.
+- Maintain a complete audit history.
+
+### CMS management
+
+Allow non-technical administrators to manage:
+
+- Homepage banners
+- Company information
+- Service pages
+- Investment products
+- Market updates
+- Research articles
+- Press releases
+- FAQs
+- Announcements
+- Contact information
+- Footer content
+
+### Financial operations
+
+Include:
+
+- Transaction ledger
+- Payment reconciliation
+- Refund records
+- Investor account records
+- Investment allocation records
+- Fee and commission configuration
+- Financial reports
+
+Financial transactions must use an auditable double-entry ledger where applicable. Never silently overwrite historical financial records.
+
+### Compliance management
+
+Include:
+
+- KYC review queue
+- AML review workflow
+- Beneficial ownership records
+- PEP screening integration placeholder
+- Sanctions screening integration placeholder
+- Source-of-funds records
+- Suspicious activity escalation workflow
+- Investor suitability assessment
+- Risk classification
+- Document expiry alerts
+- Regulatory reporting support
+- Audit trail
+
+Automated screening must only be treated as completed when connected to a validated service.
+
+---
+
+# PART VIII — TECHNOLOGY AND SYSTEM ARCHITECTURE
+
+## 18. RECOMMENDED TECHNOLOGY STACK
+
+Build using modern, maintainable and scalable technologies.
+
+### Frontend
+
+- React
+- TypeScript
+- Vite or the supported Google AI Studio project framework
+- Tailwind CSS
+- Reusable component architecture
+- Lucide icons
+- Recharts or an equivalent charting library
+- Framer Motion for subtle animations
+
+### Backend
+
+- Node.js
+- TypeScript
+- REST API architecture
+- Server-side validation
+- Secure API middleware
+- Modular service architecture
+
+### Database and authentication
+
+Use Firebase:
+
+- Firebase Authentication
+- Cloud Firestore
+- Firebase Storage
+- Firebase App Check where appropriate
+
+Use secure server-side access to sensitive operations.
+
+### Hosting
+
+Prepare for deployment through:
+
+- Google Cloud Run
+- Firebase Hosting or an appropriate frontend hosting environment
+- Google Cloud infrastructure
+
+### Integrations
+
+Design modular integration adapters for:
+
+- Payment gateways
+- Banks
+- Market data providers
+- Securities market information
+- Email services
+- SMS and OTP services
+- Identity verification
+- Document verification
+- Regulatory screening
+
+Do not invent APIs or claim integrations exist without credentials and successful testing.
+
+All API keys must be maintained in secure server-side secrets management.
+
+Never expose secrets in frontend code or source control.
+
+---
+
+# PART IX — DATABASE DESIGN
+
+## 19. CORE DATABASE COLLECTIONS
+
+Create a normalized and logically structured database model.
+
+Suggested collections:
+
+1. users
+2. investorProfiles
+3. individualKyc
+4. corporateKyc
+5. kycDocuments
+6. beneficialOwners
+7. investorRiskProfiles
+8. investmentProducts
+9. investmentCategories
+10. issuers
+11. investmentOpportunities
+12. investmentApplications
+13. investorHoldings
+14. portfolios
+15. transactions
+16. ledgerEntries
+17. payments
+18. paymentReconciliations
+19. dividends
+20. interestPayments
+21. corporateActions
+22. researchArticles
+23. marketUpdates
+24. uploadedDocuments
+25. notifications
+26. supportTickets
+27. auditLogs
+28. adminUsers
+29. rolePermissions
+30. systemSettings
+31. websiteContent
+
+Define relationships, indexes, validation rules and access permissions.
+
+Use immutable audit records for sensitive actions.
+
+Use consistent identifiers and timestamps.
+
+Separate personal information, financial information, authentication credentials and uploaded documents with appropriate security boundaries.
+
+---
+
+# PART X — SECURITY AND REGULATORY COMPLIANCE
+
+## 20. SECURITY REQUIREMENTS
+
+Security is a core requirement, not an optional feature.
+
+Implement:
+
+- HTTPS-only communication
+- Strong authentication
+- Multi-factor authentication
+- Role-based access control
+- Server-side authorization
+- Firestore security rules
+- Input validation
+- Output encoding
+- Rate limiting
+- Secure session handling
+- CSRF protection where applicable
+- Protection against common OWASP vulnerabilities
+- Secure file upload validation
+- Malware scanning integration
+- Encrypted sensitive information
+- Secure backups
+- Audit logging
+- Session expiry
+- Suspicious login monitoring
+- Account recovery controls
+
+Sensitive information must never be exposed in logs or error messages.
+
+Use the principle of least privilege.
+
+Provide privacy controls and appropriate consent management.
+
+## 21. NEPAL REGULATORY CONSIDERATIONS
+
+Design the application for the applicable laws and regulatory framework of Nepal.
+
+Take into consideration the applicable requirements of:
+
+- Securities Board of Nepal (SEBON)
+- Nepal Rastra Bank (NRB), where relevant
+- Nepal Stock Exchange (NEPSE)
+- CDS and Clearing Limited
+- Applicable AML/CFT laws
+- Securities-related legislation and regulations
+- Applicable privacy and data protection requirements
+- Tax and financial reporting requirements
+
+Important:
+
+The application must not assume that Rta Wealth has any particular securities-market licence or permission.
+
+Create configurable compliance controls based on the actual licences, approvals and business activities of the company.
+
+Before enabling any regulated activity, require confirmation of the relevant authorization.
+
+For example:
+
+- Securities dealing and brokerage activities
+- Portfolio management services
+- Merchant banking activities
+- Investment fund management
+- Public securities distribution
+- Investment advisory services
+- Pre-IPO securities offerings
+
+Distinguish between displaying investment information, collecting expressions of interest, receiving investment instructions and actually executing regulated transactions.
+
+Build approval workflows and authorization checks around these distinctions.
+
+Include configurable legal disclosures, product risk warnings, suitability requirements and investor eligibility conditions.
+
+All regulatory rules must be reviewed by qualified Nepalese legal and compliance professionals before production launch.
+
+---
+
+# PART XI — USER EXPERIENCE AND FUNCTIONALITY
+
+## 22. RESPONSIVE DESIGN
+
+The complete platform must work smoothly on:
+
+- Desktop computers
+- Laptops
+- Tablets
+- Android phones
+- iPhones
+
+Create separate optimized experiences for public visitors and authenticated investors.
+
+## 23. SEARCH AND DISCOVERY
+
+Implement global search for:
+
+- Investment products
+- Companies
+- Issuers
+- Research articles
+- Market updates
+- Financial resources
+
+Add sorting, filters and useful empty states.
+
+## 24. NOTIFICATION SYSTEM
+
+Provide:
+
+- In-app notifications
+- Email notifications
+- SMS integration
+- KYC notifications
+- Application updates
+- Payment updates
+- Maturity alerts
+- Important announcements
+
+Allow investors to manage notification preferences.
+
+## 25. CUSTOMER SUPPORT
+
+Create:
+
+- Support ticket system
+- Ticket categories
+- Ticket status
+- Secure investor communication
+- Document attachment
+- Relationship manager assignment
+- Admin response interface
+
+---
+
+# PART XII — DEMO DATA AND TESTING
+
+## 26. DEMONSTRATION ENVIRONMENT
+
+Build a fully interactive demonstration environment.
+
+Use clearly labelled fictional investor records and fictional investment products.
+
+Create:
+
+- Sample individual investor
+- Sample corporate investor
+- Sample portfolio
+- Sample IPO listing
+- Sample pre-IPO opportunity
+- Sample bond
+- Sample mutual fund
+- Sample transaction history
+- Sample KYC workflow
+
+All demonstration data must be labelled DEMO.
+
+Do not use real personal information or fabricated real-world financial performance.
+
+Provide test accounts or a safe demonstration login process.
+
+Allow demonstration of:
+
+1. Investor registration.
+2. Login.
+3. KYC submission.
+4. Document upload.
+5. Admin KYC review.
+6. Product discovery.
+7. Investment application.
+8. Application status update.
+9. Portfolio dashboard.
+10. Statement generation.
+11. Admin management.
+
+Use mock adapters for unavailable external integrations.
+
+---
+
+# PART XIII — IMPLEMENTATION AND DELIVERABLES
+
+## 27. DEVELOPMENT APPROACH
+
+Develop this as a real, modular full-stack application.
+
+Do not stop after creating a homepage.
+
+Work through the following implementation phases:
+
+### Phase 1 — Design and public website
+
+- Brand implementation
+- Responsive navigation
+- Homepage
+- About us
+- Services
+- Investment opportunities
+- Research
+- Contact
+- Footer
+
+### Phase 2 — Authentication and onboarding
+
+- Registration
+- Login
+- Password recovery
+- Investor profiles
+- Digital KYC
+- Document uploads
+- Verification workflow
+
+### Phase 3 — Investor portal
+
+- Investor dashboard
+- Portfolio overview
+- Investment marketplace
+- Product details
+- Investment applications
+- Notifications
+- Statements
+
+### Phase 4 — Administration portal
+
+- Admin dashboard
+- User management
+- KYC management
+- Product management
+- Investment application management
+- CMS
+- Compliance workflows
+- Reports
+
+### Phase 5 — Integration architecture
+
+- Payment gateway adapters
+- Market data adapters
+- Banking integration interfaces
+- Email and SMS
+- Identity verification interfaces
+- Reporting services
+
+### Phase 6 — Quality assurance
+
+- Functional testing
+- Responsive testing
+- Authentication testing
+- Role-permission testing
+- Database testing
+- Security review
+- Error handling
+- Performance optimization
+
+## 28. FINAL DEVELOPMENT INSTRUCTIONS
+
+Follow these instructions throughout development:
+
+1. Create a complete working application with a polished user interface.
+2. Use the uploaded Rta Wealth logo wherever appropriate.
+3. Maintain consistent navy-blue and gold branding.
+4. Use reusable React components and a modular code structure.
+5. Connect all essential forms to the backend.
+6. Implement persistent data storage.
+7. Make all navigation and interactive controls functional.
+8. Implement proper loading, success, error and empty states.
+9. Add validation to all forms.
+10. Protect all investor and administrative routes.
+11. Do not expose confidential investor data.
+12. Do not create fake live financial data or pretend to execute real investments.
+13. Use demo integrations until real providers are configured.
+14. Do not use hardcoded administrator credentials in production.
+15. Do not leave important navigation links or buttons non-functional.
+16. Do not compromise security for visual convenience.
+17. Create an architecture that can be extended as the company grows.
+18. Maintain clear separation between demo functionality and production functionality.
+
+### IMPORTANT PRIORITY
+
+If the complete application is too large to implement in one generation, first create the complete application architecture and a polished working foundation.
+
+Then implement each phase in sequence, preserving existing functionality.
+
+Do not remove previously implemented features when adding new modules.
+
+Do not replace functional modules with static placeholders.
+
+Before completing each phase, test the relevant user journeys and fix errors.
+
+## 29. FINAL EXPECTED OUTCOME
+
+The final result should be a premium digital wealth management platform for Ṛta Wealth Pvt. Ltd. that brings together:
+
+- Corporate website
+- Investor registration
+- Digital KYC
+- Investor dashboard
+- Investment marketplace
+- IPO investment workflows
+- Pre-IPO investment workflows
+- Equity and securities information
+- Fixed-income investment products
+- Mutual funds and other permitted investment products
+- Portfolio management
+- Wealth planning calculators
+- Payment integration architecture
+- Transaction management
+- Investor reporting
+- Compliance management
+- Administration dashboard
+- Research and market insights
+- Customer support
+
+The platform should be scalable, secure, professional, intuitive and suitable for the future development of a comprehensive digital wealth management business.
+
+The guiding philosophy of the platform is:
+
+**"Ṛta Wealth — Building Wealth with Purpose, Integrity and Perspective."**
